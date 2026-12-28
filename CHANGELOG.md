@@ -9,3 +9,9 @@
 - **Fase 5:** *El Código* (síntesis operativa en 1 página A4).
 - **Fase 5.5:** landing futurista (Camino A) + 3 assets + workflow GitHub Pages.
 - **Cierre de repo:** `README.md`, `LICENSE` (CC BY-NC-SA 4.0), `CHANGELOG.md` y deuda técnica declarada.
+
+## Fase 6 — Capa técnica (PWA) — 2026-12-28
+- M1-M8 completos y desplegados en /app/.
+- Verificación en vivo: A2HS activo, SW corriendo, auto-save funcionando.
+- Deuda técnica heredada: deploy.yml inactivo (Pages usa Deploy from branch), 5 casos reales pendientes, rangos de ventana orientativos.
+- Deuda técnica nueva: código JS/CSS compactado para caber en copy-paste — la versión formateada legible vive en el sandbox. Mantenimiento futuro más difícil.

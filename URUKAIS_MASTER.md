@@ -80,3 +80,11 @@ Código-Urukais: manual operativo del comportamiento humano. Versión 0.1 — 28
 - Fase 4: Casos de estudio (5 reales, 5 hipotéticos).
 - Fase 5: "El Código" — síntesis operativa en 1 página.
 - Fase 6 (solo con autorización): capa técnica / software.
+
+### Verificación en vivo — 2026-12-28
+- URL operativa: https://codigo.urukais.com/app/
+- Header + badge ONLINE: verificado.
+- 8 campos de Tarjeta renderizados: verificado.
+- Auto-guardado activo ("Borrador guardado"): verificado.
+- A2HS activo (banner "Instalar Urukais Campo"): verificado → confirma manifest válido + SW activo + HTTPS.
+- Manifest válido: verificado por URL directa.
