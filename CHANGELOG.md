@@ -1,0 +1,11 @@
+# CHANGELOG — CÓDIGO-URUKAIS
+
+## v1.0 — 2026-12-28
+- **Fase 0:** vehículo (`URUKAIS/`) + ADN (3 principios).
+- **Fase 1:** 10 principios + glosario (18 términos) + regla de oro + identidad visual + portada.
+- **Fase 2:** matriz 3×4 + calibración doble + taxonomía (30 señales) + tarjeta de campo + test de fuego #1.
+- **Fase 3:** taquigrafía + criterio de ventana + emergencia sin base + protocolo general + test de fuego #2.
+- **Fase 4:** 10 casos de estudio hipotéticos (plantillas).
+- **Fase 5:** *El Código* (síntesis operativa en 1 página A4).
+- **Fase 5.5:** landing futurista (Camino A) + 3 assets + workflow GitHub Pages.
+- **Cierre de repo:** `README.md`, `LICENSE` (CC BY-NC-SA 4.0), `CHANGELOG.md` y deuda técnica declarada.

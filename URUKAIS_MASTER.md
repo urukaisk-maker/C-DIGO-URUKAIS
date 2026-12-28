@@ -63,6 +63,11 @@ Código-Urukais: manual operativo del comportamiento humano. Versión 0.1 — 28
 - `assets/hero-urukais.png`, `assets/matrix-visual.png`, `assets/emblem-urukais.png`.
 - `.github/workflows/deploy.yml` — listo para despliegue automático en GitHub Pages (Opción A: raíz del repo).
 
+## Deuda técnica abierta
+
+- **Fase 4 (ampliación):** 5 casos reales anonimizados — pendiente de aportación del operador. Los 10 hipotéticos son plantilla, no banco de pruebas.
+- **Rangos de ventana (P-10):** siguen siendo orientativos (declarado en Fase 3). Los casos hipotéticos no los validan con datos reales.
+
 ## Rutas del vehículo
 - `01_DOCTRINA/` — glosario, principios, doctrina.
 - `02_CAMPO/` — matriz de observación, protocolos de campo.
