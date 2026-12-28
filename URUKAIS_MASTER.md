@@ -4,7 +4,7 @@ Código-Urukais: manual operativo del comportamiento humano. Versión 0.1 — 28
 
 # URUKAIS_MASTER — Índice operativo
 
-**Estado:** Fase 2 completa · en espera de validación para Fase 3 (protocolos de campo).
+**Estado:** Fase 3 completa · en espera de validación para Fase 4 (casos de estudio).
 
 ## Fase 0 — Reconocimiento (cerrada y fechada: 2026-12-28)
 
@@ -36,6 +36,15 @@ Código-Urukais: manual operativo del comportamiento humano. Versión 0.1 — 28
 - `02_CAMPO/URK_CAM_taxonomia_v1.0_20261228.md` — 30 señales (10V/10O/10S), cada una con contexto que la invalida.
 - `02_CAMPO/URK_CAM_tarjeta_v1.0_20261228.md` — tarjeta de campo ejecutable (8 campos + plantilla en blanco).
 - `02_CAMPO/URK_CAM_testfuego_v1.0_20261228.md` — prueba de humo (veredicto: se sostiene, 3 grietas para Fase 3).
+
+## Fase 3 — Protocolos de Campo (cerrada y fechada: 2026-12-28)
+
+**Entregables (`02_CAMPO/`):**
+- `02_CAMPO/URK_CAM_taquigrafia_v1.0_20261228.md` — notación abreviada, plantilla 1 línea, volcado ≤ 15 min (cierra grieta #1).
+- `02_CAMPO/URK_CAM_ventana_v1.0_20261228.md` — disparadores, señales de cierre, rangos por escenario, regla no-actuar y 5 casos test (cierra grieta #2 con salvedad).
+- `02_CAMPO/URK_CAM_emergencia_v1.0_20261228.md` — base provisional 30–60 s, degradación Baja, promoción a Media y excepción seguridad (cierra grieta #3 en doctrina).
+- `02_CAMPO/URK_CAM_protocolo_v1.0_20261228.md` — ciclo operativo de 5 fases, higiene P-09 y registro de sesgo.
+- `02_CAMPO/URK_CAM_testfuego2_v1.0_20261228.md` — validación cruzada de las 3 grietas.
 
 ## Rutas del vehículo
 - `01_DOCTRINA/` — glosario, principios, doctrina.
