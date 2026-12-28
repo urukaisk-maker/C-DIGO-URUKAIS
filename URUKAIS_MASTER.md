@@ -88,3 +88,9 @@ Código-Urukais: manual operativo del comportamiento humano. Versión 0.1 — 28
 - Auto-guardado activo ("Borrador guardado"): verificado.
 - A2HS activo (banner "Instalar Urukais Campo"): verificado → confirma manifest válido + SW activo + HTTPS.
 - Manifest válido: verificado por URL directa.
+
+## Fase 7 — Ampliación doctrinal: Liderazgo (cerrada: 2026-12-28)
+
+- `01_DOCTRINA/URK_DOC_liderazgo_v1.0_20261228.md` — 7 principios específicos (`L-01` → `L-07`).
+- `02_CAMPO/URK_CAM_liderazgo_matriz_v1.0_20261228.md` — matriz adaptada a equipos.
+- `03_SALIDAS/URK_OUT_liderazgo_caso_hip_01_v1.0_20261228.md` — caso de estudio (falso consenso).
