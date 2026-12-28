@@ -121,3 +121,9 @@ Código-Urukais: manual operativo del comportamiento humano. Versión 0.1 — 28
 - `04_PRODUCTO/URK_LIB_indice_v1.0_20261228.md` — índice completo (6 partes, 11 caps + 2 anexos).
 - `04_PRODUCTO/URK_LIB_cap01_fundamentos_v1.0_20261228.md` — capítulo 1 (muestra gratuita).
 - `04_PRODUCTO/URK_LIB_guia_maquetacion_v1.0_20261228.md` — guía de exportación y distribución.
+
+## Fase 8 — Parte II: Matriz 3×4 (cerrada: 2026-12-28)
+
+- `04_PRODUCTO/URK_LIB_cap02_calibracion_v1.0_20261228.md` — Cap. 2 (calibración doble).
+- `04_PRODUCTO/URK_LIB_cap03_matriz_v1.0_20261228.md` — Cap. 3 (matriz 3×4 y escalada).
+- `04_PRODUCTO/URK_LIB_cap04_taxonomia_v1.0_20261228.md` — Cap. 4 (taxonomía 30 señales).
