@@ -123,29 +123,14 @@ Código-Urukais: manual operativo del comportamiento humano. Versión 0.1 — 28
 - `04_PRODUCTO/URK_LIB_guia_maquetacion_v1.0_20261228.md` — guía de exportación y distribución.
 
 
-## Fase 8 — Parte II: Matriz 3×4 (cerrada: 2026-12-28)
+## Fase 8 — Libro Freemium (cerrada: 2026-12-28)
 
-- `04_PRODUCTO/URK_LIB_cap02_calibracion_v1.0_20261228.md` — Cap. 2 (calibración doble).
-- `04_PRODUCTO/URK_LIB_cap03_matriz_v1.0_20261228.md` — Cap. 3 (matriz 3×4 y escalada).
-- `04_PRODUCTO/URK_LIB_cap04_taxonomia_v1.0_20261228.md` — Cap. 4 (taxonomía 30 señales).
+- **Muestra gratuita:** `URK_LIB_cap00_prefacio`, `URK_LIB_cap01_fundamentos`.
+- **Índice y guía:** `URK_LIB_indice`, `URK_LIB_guia_maquetacion`.
+- **Parte II — Matriz 3×4:** `URK_LIB_cap02_calibracion`, `URK_LIB_cap03_matriz`, `URK_LIB_cap04_taxonomia`.
+- **Parte III — Protocolos:** `URK_LIB_cap05_taquigrafia`, `URK_LIB_cap06_ventana`.
+- **Parte IV — 4 Dominios:** `URK_LIB_cap07_liderazgo`, `URK_LIB_cap08_negociacion`, `URK_LIB_cap09_habitos`, `URK_LIB_cap10_marketing`.
+- **Parte V — 14 Casos:** `URK_LIB_cap11_casos`.
+- **Parte VI — Anexos:** `URK_LIB_anexoA_codigo`, `URK_LIB_anexoB_tarjeta_pwa`.
 
-## Fase 8 — Parte III: Protocolos de Campo (cerrada: 2026-12-28)
-
-- `04_PRODUCTO/URK_LIB_cap05_taquigrafia_v1.0_20261228.md` — Cap. 5 (taquigrafía y regla 15 min).
-- `04_PRODUCTO/URK_LIB_cap06_ventana_v1.0_20261228.md` — Cap. 6 (ventana de decisión P-10).
-
-## Fase 8 — Parte IV: 4 Dominios downstream (cerrada: 2026-12-28)
-
-- `04_PRODUCTO/URK_LIB_cap07_liderazgo_v1.0_20261228.md` — Cap. 7 (Liderazgo).
-- `04_PRODUCTO/URK_LIB_cap08_negociacion_v1.0_20261228.md` — Cap. 8 (Negociación).
-- `04_PRODUCTO/URK_LIB_cap09_habitos_v1.0_20261228.md` — Cap. 9 (Hábitos).
-- `04_PRODUCTO/URK_LIB_cap10_marketing_v1.0_20261228.md` — Cap. 10 (Marketing).
-
-## Fase 8 — Parte V: 14 Casos Comentados (cerrada: 2026-12-28)
-
-- `04_PRODUCTO/URK_LIB_cap11_casos_v1.0_20261228.md` — Cap. 11 (10 casos base + 4 casos de dominio en formato resumen).
-
-## Fase 8 — Parte VI: Anexos Operativos (cerrada: 2026-12-28)
-
-- `04_PRODUCTO/URK_LIB_anexoA_codigo_v1.0_20261228.md` — Anexo A (El Código en 1 página A4 recortable).
-- `04_PRODUCTO/URK_LIB_anexoB_tarjeta_pwa_v1.0_20261228.md` — Anexo B (Tarjeta de Campo + Guía Rápida PWA).
+**Deuda visible:** Parte IV (~1600 palabras) y Parte V (~350 palabras) condensadas. Expansión si el teaser valida interés.
