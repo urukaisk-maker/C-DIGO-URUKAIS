@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#101216" />
+  <title>Urukais Campo — PWA Operativa</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="manifest" href="manifest.webmanifest" />
+  <link rel="stylesheet" href="styles/app.css" />
+</head>
+<body>
+  <header class="app-header">
+    <div class="header-brand">
+      <img src="../assets/emblem-urukais.png" alt="Urukais" class="header-emblem" />
+      <div>
+        <div class="header-title">URUKAIS CAMPO</div>
+        <div class="header-version">v1.0 · Fase 6</div>
+      </div>
+    </div>
+    <div id="net-status" class="net-badge online">ONLINE</div>
+  </header>
+  <main class="app-main">
+    <section id="view-tarjeta" class="view active">
+      <div class="view-head"><h2>Tarjeta de Campo</h2><span id="draft-status" class="draft-pill">Listo</span></div>
+      <div id="tarjeta-container"></div>
+    </section>
+    <section id="view-taquigrafia" class="view">
+      <div class="view-head"><h2>Taquigrafía asistida</h2><span class="draft-pill">En vivo</span></div>
+      <div id="taquigrafia-container"></div>
+    </section>
+    <section id="view-ventana" class="view">
+      <div class="view-head"><h2>Ventana de decisión</h2><span class="draft-pill">P-10</span></div>
+      <div id="ventana-container"></div>
+    </section>
+    <section id="view-historial" class="view">
+      <div class="view-head"><h2>Historial local</h2><button id="btn-export-all" class="btn-small">Exportar JSON</button></div>
+      <div id="historial-list" class="historial-list"></div>
+      <div class="historial-actions">
+        <label class="btn-small btn-ghost">Importar JSON<input type="file" id="input-import" accept=".json" hidden /></label>
+        <button id="btn-reset-all" class="btn-small btn-danger">Reset datos</button>
+      </div>
+    </section>
+  </main>
+  <div id="a2hs-banner" class="a2hs-banner" hidden>
+    <span>Instalar Urukais Campo</span>
+    <button type="button" id="btn-a2hs-install" class="btn-small">Instalar</button>
+  </div>
+  <nav class="bottom-nav" aria-label="Navegación principal">
+    <button class="nav-btn active" data-view="tarjeta"><span class="nav-icon">◫</span><span>Tarjeta</span></button>
+    <button class="nav-btn" data-view="taquigrafia"><span class="nav-icon">✎</span><span>Taquigrafía</span></button>
+    <button class="nav-btn" data-view="ventana"><span class="nav-icon">◔</span><span>Ventana</span></button>
+    <button class="nav-btn" data-view="historial"><span class="nav-icon">≡</span><span>Historial</span></button>
+  </nav>
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
