@@ -49,5 +49,47 @@ a:hover{border-color:#F5A623}
 <a href="https://github.com/urukaisk-maker/C-DIGO-URUKAIS/blob/master/04_PRODUCTO/URK_LIB_anexoB_tarjeta_pwa_v1.0_20261228.md"><span class="cid">ANEXO B</span><div class="ct">Tarjeta de Campo y guía de la PWA</div></a>
 
 <a class="back" href="../">← Volver al inicio</a>
+
+<div id="reader" style="display:none;margin-top:20px">
+  <button id="backBtn" style="background:none;border:1px solid #F5A623;color:#F5A623;padding:8px 14px;border-radius:6px;cursor:pointer;margin-bottom:20px">← Volver al índice</button>
+  <article id="mdBody" style="color:#EDEAE3;line-height:1.75"></article>
+</div>
+<script>
+const body = document.getElementById('mdBody');
+const reader = document.getElementById('reader');
+const back = document.getElementById('backBtn');
+const items = [...document.querySelectorAll('a[href*="04_PRODUCTO/"]')];
+const showIdx = (on) => {
+  reader.style.display = on ? 'none' : 'block';
+  document.querySelectorAll('h2, a[href*="04_PRODUCTO/"]').forEach(el => el.style.display = on ? '' : 'none');
+};
+const esc = t => t.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
+const inl = t => esc(t).replace(/\*\*([^*]+)\*\*/g,'<strong>$1</strong>').replace(/\*([^*]+)\*/g,'<em>$1</em>').replace(/`([^`]+)`/g,'<code style="background:#1d212b;color:#F5A623;padding:1px 5px;border-radius:4px">$1</code>');
+const render = md => md.split(/?
+/).map(l => {
+  l = l.trim();
+  if (ls -la 04_PRODUCTO/) return '';
+  if (l === '---') return '<hr style="border:none;border-top:1px solid #252a35;margin:18px 0">';
+  if (l.startsWith('### ')) return '<h3 style="color:#EDEAE3;margin:18px 0 8px">'+inl(l.slice(4))+'</h3>';
+  if (l.startsWith('## ')) return '<h2 style="border:none;font-size:1.25rem;margin:24px 0 10px">'+inl(l.slice(3))+'</h2>';
+  if (l.startsWith('# ')) return '<h1 style="font-size:1.6rem;margin:0 0 14px">'+inl(l.slice(2))+'</h1>';
+  if (l.startsWith('> ')) return '<blockquote style="border-left:3px solid #F5A623;padding:8px 14px;background:rgba(245,166,35,.08);margin:14px 0">'+inl(l.slice(2))+'</blockquote>';
+  if (l.startsWith('- ')) return '<div style="margin:4px 0 4px 16px">• '+inl(l.slice(2))+'</div>';
+  return '<p style="margin:8px 0">'+inl(l)+'</p>';
+}).join('');
+items.forEach(a => {
+  const file = a.href.split('/04_PRODUCTO/')[1];
+  a.href = '#' + file;
+  a.onclick = async (e) => {
+    e.preventDefault();
+    showIdx(false);
+    body.innerHTML = '<p>Cargando...</p>';
+    const r = await fetch('../04_PRODUCTO/' + file);
+    body.innerHTML = r.ok ? render(await r.text()) : '<p>Error cargando ' + file + '</p>';
+    window.scrollTo(0,0);
+  };
+});
+back.onclick = () => { showIdx(true); history.replaceState(null,'',location.pathname); };
+</script>
 </body>
 </html>
