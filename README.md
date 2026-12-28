@@ -17,13 +17,13 @@ Manual operativo del comportamiento humano orientado a lectura de intención, le
 
 ## Enlaces
 
-- **Landing pública (GitHub Pages):** https://urukaisk-maker.github.io/C-DIGO-URUKAIS/
+- **Landing pública (GitHub Pages):** pendiente de activación (`https://urukaisk-maker.github.io/C-DIGO-URUKAIS/`).
 - **Índice maestro:** [`URUKAIS_MASTER.md`](URUKAIS_MASTER.md)
 
 ## Estado
 
-**Fases 0–5 completas · Fase 6 (capa técnica) bloqueada hasta autorización explícita.**
+**Fases 0–5.5 completas · Fase 6 (capa técnica) bloqueada hasta autorización explícita.**
 
 ## Licencia
 
-Distribuido bajo licencia **CC BY-NC-SA 4.0** (uso libre no comercial, atribución y compartir igual). Véase [`LICENSE`](LICENSE).
+Distribuido bajo licencia **CC BY-NC-SA 4.0** (uso libre no comercial, atribución y compartir igual). *Uso comercial por terceros: contactar para licencia separada.* Véase [`LICENSE`](LICENSE).
