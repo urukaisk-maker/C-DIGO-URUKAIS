@@ -1,6 +1,6 @@
 # Matriz de Observación de Negociación — Código-Urukais
 
-**ID:** `URK_CAM_negociacion_matriz_v1.0_20261228` · **Versión:** 1.0 · **Fecha:** 28 de diciembre de 2026 · **Fase 7b (Negociación)**
+**ID:** `URK_CAM_negociacion_matriz_v1.0_20261228` · **Versión:** 1.0 · **Fecha:** 28 de diciembre de 2026 · **Fase 7c (Negociación)**
 
 | Canal \ Estado | **Línea base** | **Desviación** | **Disposición (congruencia)** | **Límite falso / tensión (incongruencia)** |
 |----------------|----------------|----------------|-------------------------------|--------------------------------------------|

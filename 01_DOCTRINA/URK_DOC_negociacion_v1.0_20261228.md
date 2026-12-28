@@ -1,6 +1,6 @@
 # Doctrina de Negociación — Código-Urukais
 
-**ID:** `URK_DOC_negociacion_v1.0_20261228` · **Versión:** 1.0 · **Fecha:** 28 de diciembre de 2026 · **Fase 7b (Negociación)**
+**ID:** `URK_DOC_negociacion_v1.0_20261228` · **Versión:** 1.0 · **Fecha:** 28 de diciembre de 2026 · **Fase 7c (Negociación)**
 **Anclaje:** aplicación *downstream* de la lectura de intención (`P-01` → `P-10`) a negociación y persuasión.
 
 ---
