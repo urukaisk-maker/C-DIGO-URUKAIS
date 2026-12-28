@@ -22,8 +22,8 @@ Manual operativo del comportamiento humano orientado a lectura de intención, le
 
 ## Estado
 
-**Fases 0–5.5 completas · Fase 6 (capa técnica) bloqueada hasta autorización explícita.**
+**Fases 0–6 completas · PWA de campo operativa en `/app/` · En producción: https://codigo.urukais.com**
 
 ## Licencia
 
-Distribuido bajo licencia **CC BY-NC-SA 4.0** (uso libre no comercial, atribución y compartir igual). *Uso comercial por terceros: contactar para licencia separada.* Véase [`LICENSE`](LICENSE).
+Distribuido bajo licencia **CC BY-SA 4.0** (uso libre, incluido comercial, con atribución y compartir igual). Véase [`LICENSE`](LICENSE).
