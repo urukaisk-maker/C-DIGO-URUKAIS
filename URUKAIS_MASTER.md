@@ -4,7 +4,7 @@ Código-Urukais: manual operativo del comportamiento humano. Versión 0.1 — 28
 
 # URUKAIS_MASTER — Índice operativo
 
-**Estado:** Fase 3 completa · en espera de validación para Fase 4 (casos de estudio).
+**Estado:** Fases 0–5 + 5.5 completas · pendiente de push a GitHub y activación de GitHub Pages.
 
 ## Fase 0 — Reconocimiento (cerrada y fechada: 2026-12-28)
 
@@ -45,6 +45,23 @@ Código-Urukais: manual operativo del comportamiento humano. Versión 0.1 — 28
 - `02_CAMPO/URK_CAM_emergencia_v1.0_20261228.md` — base provisional 30–60 s, degradación Baja, promoción a Media y excepción seguridad (cierra grieta #3 en doctrina).
 - `02_CAMPO/URK_CAM_protocolo_v1.0_20261228.md` — ciclo operativo de 5 fases, higiene P-09 y registro de sesgo.
 - `02_CAMPO/URK_CAM_testfuego2_v1.0_20261228.md` — validación cruzada de las 3 grietas.
+
+## Fase 4 — Casos de Estudio (cerrada y fechada: 2026-12-28)
+
+10 casos hipotéticos variados (plantillas) en `03_SALIDAS/` (2 por cada escenario: negociación 1:1, grupo, informal, crisis, emergencia SB):
+- `03_SALIDAS/URK_OUT_caso_hip_01_v1.0_20261228.md` → `URK_OUT_caso_hip_10_v1.0_20261228.md`.
+
+*(Nota: sin casos reales anonimizados aportados aún; se sustituyen por 10 hipotéticos declarados como plantillas.)*
+
+## Fase 5 — "El Código" (cerrada y fechada: 2026-12-28)
+
+- `01_DOCTRINA/URK_DOC_codigo_v1.0_20261228.md` — síntesis operativa de 1 página A4.
+
+## Fase 5.5 — Landing Futurista y GitHub Pages (cerrada y fechada: 2026-12-28)
+
+- `index.html`, `style.css`, `script.js` — Camino A (Ónix `#101216`, Ámbar `#F5A623`, Hueso `#EDEAE3`).
+- `assets/hero-urukais.png`, `assets/matrix-visual.png`, `assets/emblem-urukais.png`.
+- `.github/workflows/deploy.yml` — listo para despliegue automático en GitHub Pages (Opción A: raíz del repo).
 
 ## Rutas del vehículo
 - `01_DOCTRINA/` — glosario, principios, doctrina.
