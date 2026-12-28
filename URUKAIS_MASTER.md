@@ -114,17 +114,12 @@ Código-Urukais: manual operativo del comportamiento humano. Versión 0.1 — 28
 - `02_CAMPO/URK_CAM_marketing_matriz_v1.0_20261228.md` — matriz adaptada a marketing.
 - `03_SALIDAS/URK_OUT_marketing_caso_hip_01_v1.0_20261228.md` — caso de estudio (alta visita, cero compra).
 
-## Fase 8 — Opción D: Libro Freemium (arrancada: 2026-12-28)
-
-- Licencia: Opción A — doctrina base CC BY-SA 4.0, edición vende curación + narrativa + ejercicios + formato.
-- Precios: Digital 24 € · Impreso 39 € · Pack 55 €.
-- `04_PRODUCTO/URK_LIB_indice_v1.0_20261228.md` — índice completo (6 partes, 11 caps + 2 anexos).
-- `04_PRODUCTO/URK_LIB_cap01_fundamentos_v1.0_20261228.md` — capítulo 1 (muestra gratuita).
-- `04_PRODUCTO/URK_LIB_guia_maquetacion_v1.0_20261228.md` — guía de exportación y distribución.
-
 
 ## Fase 8 — Libro Freemium (cerrada: 2026-12-28)
 
+**Estrategia:** Licencia Opción A (doctrina base CC BY-SA 4.0; la edición vende curación, narrativa, ejercicios y formato). Precios: Digital 24 € · Impreso 39 € · Pack 55 €.
+
+**Estructura (16 archivos en `04_PRODUCTO/`):**
 - **Muestra gratuita:** `URK_LIB_cap00_prefacio`, `URK_LIB_cap01_fundamentos`.
 - **Índice y guía:** `URK_LIB_indice`, `URK_LIB_guia_maquetacion`.
 - **Parte II — Matriz 3×4:** `URK_LIB_cap02_calibracion`, `URK_LIB_cap03_matriz`, `URK_LIB_cap04_taxonomia`.
