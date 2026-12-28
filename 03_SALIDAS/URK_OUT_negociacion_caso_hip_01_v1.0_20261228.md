@@ -1,5 +1,7 @@
 # Caso de Estudio — Negociación 01 (Falso "Inamovible" en Plazo)
 
+**Fase:** 7c (Negociación) · **Versión:** 1.0 · **Fecha:** 28 de diciembre de 2026
+
 **ID:** `URK_OUT_negociacion_caso_hip_01_v1.0_20261228` · **Tipo:** Hipotético · **Dominio:** Negociación y persuasión
 
 - **Escenario:** Renegociación de contrato anual con proveedor clave. El proveedor afirma que el precio y el plazo de pago son inamovibles.
