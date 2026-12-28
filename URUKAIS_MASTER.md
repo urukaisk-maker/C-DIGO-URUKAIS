@@ -134,3 +134,8 @@ Código-Urukais: manual operativo del comportamiento humano. Versión 0.1 — 28
 - `04_PRODUCTO/URK_LIB_cap08_negociacion_v1.0_20261228.md` — Cap. 8 (Negociación).
 - `04_PRODUCTO/URK_LIB_cap09_habitos_v1.0_20261228.md` — Cap. 9 (Hábitos).
 - `04_PRODUCTO/URK_LIB_cap10_marketing_v1.0_20261228.md` — Cap. 10 (Marketing).
+
+## Fase 8 — Parte III: Protocolos de Campo (cerrada: 2026-12-28)
+
+- `04_PRODUCTO/URK_LIB_cap05_taquigrafia_v1.0_20261228.md` — Cap. 5 (taquigrafía y regla 15 min).
+- `04_PRODUCTO/URK_LIB_cap06_ventana_v1.0_20261228.md` — Cap. 6 (ventana de decisión P-10).
