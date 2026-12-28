@@ -113,3 +113,11 @@ Código-Urukais: manual operativo del comportamiento humano. Versión 0.1 — 28
 - `01_DOCTRINA/URK_DOC_marketing_v1.0_20261228.md` — 7 principios específicos (`M-01` → `M-07`).
 - `02_CAMPO/URK_CAM_marketing_matriz_v1.0_20261228.md` — matriz adaptada a marketing.
 - `03_SALIDAS/URK_OUT_marketing_caso_hip_01_v1.0_20261228.md` — caso de estudio (alta visita, cero compra).
+
+## Fase 8 — Opción D: Libro Freemium (arrancada: 2026-12-28)
+
+- Licencia: Opción A — doctrina base CC BY-SA 4.0, edición vende curación + narrativa + ejercicios + formato.
+- Precios: Digital 24 € · Impreso 39 € · Pack 55 €.
+- `04_PRODUCTO/URK_LIB_indice_v1.0_20261228.md` — índice completo (6 partes, 11 caps + 2 anexos).
+- `04_PRODUCTO/URK_LIB_cap01_fundamentos_v1.0_20261228.md` — capítulo 1 (muestra gratuita).
+- `04_PRODUCTO/URK_LIB_guia_maquetacion_v1.0_20261228.md` — guía de exportación y distribución.
