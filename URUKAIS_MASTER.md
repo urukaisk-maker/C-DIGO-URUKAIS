@@ -4,7 +4,7 @@ Código-Urukais: manual operativo del comportamiento humano. Versión 0.1 — 28
 
 # URUKAIS_MASTER — Índice operativo
 
-**Estado:** Fase 1 completa · en espera de validación para Fase 2 (matriz de observación).
+**Estado:** Fase 2 completa · en espera de validación para Fase 3 (protocolos de campo).
 
 ## Fase 0 — Reconocimiento (cerrada y fechada: 2026-12-28)
 
@@ -27,6 +27,15 @@ Código-Urukais: manual operativo del comportamiento humano. Versión 0.1 — 28
 - `01_DOCTRINA/portada.md` — sello y lema.
 
 **Soporte (decisión B2):** Fuente de verdad = Markdown en repo. PDF = manual cerrado de distribución; Notion/Word = espejo editable. Si divergen, manda el Markdown.
+
+## Fase 2 — Matriz de Observación (cerrada y fechada: 2026-12-28)
+
+**Entregables (`02_CAMPO/`):**
+- `02_CAMPO/URK_CAM_matriz_v1.0_20261228.md` — matriz 3 canales × 4 estados + regla de escalada + ventana de decisión.
+- `02_CAMPO/URK_CAM_calibracion_v1.0_20261228.md` — calibración doble (sujeto + observador), emergencia y falsos positivos.
+- `02_CAMPO/URK_CAM_taxonomia_v1.0_20261228.md` — 30 señales (10V/10O/10S), cada una con contexto que la invalida.
+- `02_CAMPO/URK_CAM_tarjeta_v1.0_20261228.md` — tarjeta de campo ejecutable (8 campos + plantilla en blanco).
+- `02_CAMPO/URK_CAM_testfuego_v1.0_20261228.md` — prueba de humo (veredicto: se sostiene, 3 grietas para Fase 3).
 
 ## Rutas del vehículo
 - `01_DOCTRINA/` — glosario, principios, doctrina.
