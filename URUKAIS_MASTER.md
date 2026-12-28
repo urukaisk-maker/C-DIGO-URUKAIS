@@ -107,3 +107,9 @@ Código-Urukais: manual operativo del comportamiento humano. Versión 0.1 — 28
 - `01_DOCTRINA/URK_DOC_negociacion_v1.0_20261228.md` — 7 principios específicos (`N-01` → `N-07`).
 - `02_CAMPO/URK_CAM_negociacion_matriz_v1.0_20261228.md` — matriz adaptada a negociación.
 - `03_SALIDAS/URK_OUT_negociacion_caso_hip_01_v1.0_20261228.md` — caso de estudio (falso inamovible).
+
+## Fase 7d — Ampliación doctrinal: Marketing (cerrada: 2026-12-28)
+
+- `01_DOCTRINA/URK_DOC_marketing_v1.0_20261228.md` — 7 principios específicos (`M-01` → `M-07`).
+- `02_CAMPO/URK_CAM_marketing_matriz_v1.0_20261228.md` — matriz adaptada a marketing.
+- `03_SALIDAS/URK_OUT_marketing_caso_hip_01_v1.0_20261228.md` — caso de estudio (alta visita, cero compra).
