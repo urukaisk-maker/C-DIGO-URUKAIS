@@ -100,3 +100,9 @@ Código-Urukais: manual operativo del comportamiento humano. Versión 0.1 — 28
 - `01_DOCTRINA/URK_DOC_habitos_v1.0_20261228.md` — 7 principios específicos (`H-01` → `H-07`).
 - `02_CAMPO/URK_CAM_habitos_matriz_v1.0_20261228.md` — matriz adaptada a autogestión conductual.
 - `03_SALIDAS/URK_OUT_habitos_caso_hip_01_v1.0_20261228.md` — caso de estudio (abandono silencioso de rutina).
+
+## Fase 7 — Ampliación doctrinal: Liderazgo (cerrada: 2026-12-28)
+
+- `01_DOCTRINA/URK_DOC_liderazgo_v1.0_20261228.md` — 7 principios específicos (`L-01` → `L-07`).
+- `02_CAMPO/URK_CAM_liderazgo_matriz_v1.0_20261228.md` — matriz adaptada a equipos.
+- `03_SALIDAS/URK_OUT_liderazgo_caso_hip_01_v1.0_20261228.md` — caso de estudio (falso consenso).
