@@ -144,3 +144,7 @@ Código-Urukais: manual operativo del comportamiento humano. Versión 0.1 — 28
 
 - `04_PRODUCTO/URK_LIB_anexoA_codigo_v1.0_20261228.md` — Anexo A (El Código en 1 página A4 recortable).
 - `04_PRODUCTO/URK_LIB_anexoB_tarjeta_pwa_v1.0_20261228.md` — Anexo B (Tarjeta de Campo + Guía Rápida PWA).
+
+## Fase 8 — Parte V: 14 Casos Comentados (cerrada: 2026-12-28)
+
+- `04_PRODUCTO/URK_LIB_cap11_casos_v1.0_20261228.md` — Cap. 11 (10 casos base + 4 casos de dominio en formato resumen).
