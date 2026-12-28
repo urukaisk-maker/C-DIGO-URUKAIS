@@ -145,7 +145,7 @@ async function loadChapter(file, linkEl){
   }catch(err){
     statusEl.className='error';
     statusEl.innerHTML = 'No se pudo cargar el capítulo (' + err.message + ').<br><br>' +
-      '<a class="gh-link" target="_blank" href="https://github.com/urukaisk-maker/C-DIGO-URUKAIS/blob/master/04_PRODUCTO/' + file + '">Ver en GitHub →</a>';
+      '<a class="gh-link" target="_blank" href="#' + file + '">Ver en GitHub →</a>';
   }
 }
 
