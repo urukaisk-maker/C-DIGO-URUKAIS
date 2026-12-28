@@ -21,3 +21,12 @@
 - Motivo: permitir uso comercial a terceros (eliminado el término NC).
 - Se mantienen: atribución (BY) y compartir igual (SA).
 - README.md actualizado: sección Licencia y estado (Fases 0–6).
+
+## Fase 7 — Ampliación doctrinal: 4 dominios downstream — 2026-12-28
+- Dominio **Liderazgo**: `URK_DOC_liderazgo` + matriz + caso hipotético (`65de22b`).
+- Dominio **Hábitos**: `URK_DOC_habitos` + matriz + caso hipotético (`6604c43`).
+- Dominio **Negociación**: `URK_DOC_negociacion` + matriz + caso hipotético (`bd57369`).
+- Dominio **Marketing**: `URK_DOC_marketing` + matriz + caso hipotético (`35567f2`).
+- 28 principios nuevos (7 por dominio) anclados en `P-01` → `P-10`.
+- 4 matrices adaptadas por dominio + 4 casos hipotéticos de ejemplo.
+- Limpieza de master (sección Liderazgo duplicada) en `2ef041b`.
