@@ -1,29 +1,41 @@
 # CÓDIGO-URUKAIS
 
-*Observa la señal, luego actúa.*
+![Código-Urukais Hero](assets/hero-urukais.png)
 
-Manual operativo del comportamiento humano orientado a lectura de intención, lenguaje no verbal, calibración de línea base y decisión en tiempo real.
+> **Observa la señal, luego actúa.**
+> Manual operativo del comportamiento humano · Doctrina, herramientas de campo, PWA offline-first y libro freemium.
 
-## Estructura del repositorio
+[![Licencia: CC BY-SA 4.0](https://img.shields.io/badge/Licencia-CC%20BY--SA%204.0-F5A623?style=flat-square)](LICENSE)
+[![Landing](https://img.shields.io/badge/Web-codigo.urukais.com-101216?style=flat-square)](https://codigo.urukais.com)
+[![PWA](https://img.shields.io/badge/PWA-Urukais%20Campo-F5A623?style=flat-square)](https://codigo.urukais.com/app/)
+[![Versión](https://img.shields.io/badge/Versi%C3%B3n-v1.0-EDEAE3?style=flat-square)](CHANGELOG.md)
 
-| Ruta | Contenido |
-|------|-----------|
-| `01_DOCTRINA/` | Principios (`v0`, `v1`), glosario (18 términos), regla de oro, identidad visual, portada y *El Código* (1 página A4). |
-| `02_CAMPO/` | Matriz 3×4, calibración doble, taxonomía de 30 señales, tarjeta de campo, taquigrafía, ventana, emergencia, protocolo general y tests de fuego. |
-| `03_SALIDAS/` | 10 casos de estudio hipotéticos (plantillas) cubriendo todos los escenarios de ventana. |
-| `assets/` | Recursos gráficos oficiales (Ónix `#101216`, Ámbar `#F5A623`, Hueso `#EDEAE3`). |
-| `index.html` | Portal web estático futurista (Camino A) para despliegue en GitHub Pages. |
-| `URUKAIS_MASTER.md` | Índice maestro, estado vigente y deuda técnica abierta. |
+## Enlaces en producción
 
-## Enlaces
+- **Landing oficial:** https://codigo.urukais.com
+- **PWA de campo (offline-first):** https://codigo.urukais.com/app/
+- **Índice maestro:** [URUKAIS_MASTER.md](URUKAIS_MASTER.md)
+- **Changelog:** [CHANGELOG.md](CHANGELOG.md)
 
-- **Landing pública (GitHub Pages):** pendiente de activación (`https://urukaisk-maker.github.io/C-DIGO-URUKAIS/`).
-- **Índice maestro:** [`URUKAIS_MASTER.md`](URUKAIS_MASTER.md)
+## Arquitectura
 
-## Estado
+- **01_DOCTRINA/** — 10 principios base (P-01→P-10), glosario, regla de oro y 4 doctrinas de dominio.
+- **02_CAMPO/** — Matriz 3×4, calibración, taxonomía (30 señales), tarjeta, taquigrafía y ventana.
+- **03_SALIDAS/** — 10 casos hipotéticos base + 4 casos de dominio (downstream).
+- **04_PRODUCTO/** — Libro Freemium completo (16 archivos: índice, Caps. 0–11, Anexos A–B y guía).
+- **app/** — PWA operativa offline-first (Vanilla JS, IndexedDB, Service Worker, Manifest).
+- **assets/** — Identidad visual (Ónix #101216 · Ámbar #F5A623 · Hueso #EDEAE3).
 
-**Fases 0–6 completas · PWA de campo operativa en `/app/` · En producción: https://codigo.urukais.com**
+## Matriz 3×4
+
+![Matriz 3x4 Urukais](assets/matrix-visual.png)
+
+Toda observación cruza **3 canales** (**Verbal · Vocal · Visual**) contra **4 estados** (**Línea base · Desviación · Congruencia · Incongruencia**).
+
+## Emblema
+
+<p align="center"><img src="assets/emblem-urukais.png" width="140" alt="Emblema Urukais"></p>
 
 ## Licencia
 
-Distribuido bajo licencia **CC BY-SA 4.0** (uso libre, incluido comercial, con atribución y compartir igual). Véase [`LICENSE`](LICENSE).
+Distribuido bajo **[CC BY-SA 4.0](LICENSE)**.
