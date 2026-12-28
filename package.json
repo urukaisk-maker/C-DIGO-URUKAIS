@@ -1,0 +1,7 @@
+{
+  "name": "urukais-campo-tests",
+  "type": "module",
+  "scripts": {
+    "test": "node --test app/tests/"
+  }
+}
