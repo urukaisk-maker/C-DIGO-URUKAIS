@@ -127,3 +127,10 @@ Código-Urukais: manual operativo del comportamiento humano. Versión 0.1 — 28
 - `04_PRODUCTO/URK_LIB_cap02_calibracion_v1.0_20261228.md` — Cap. 2 (calibración doble).
 - `04_PRODUCTO/URK_LIB_cap03_matriz_v1.0_20261228.md` — Cap. 3 (matriz 3×4 y escalada).
 - `04_PRODUCTO/URK_LIB_cap04_taxonomia_v1.0_20261228.md` — Cap. 4 (taxonomía 30 señales).
+
+## Fase 8 — Parte IV: 4 Dominios downstream (cerrada: 2026-12-28)
+
+- `04_PRODUCTO/URK_LIB_cap07_liderazgo_v1.0_20261228.md` — Cap. 7 (Liderazgo).
+- `04_PRODUCTO/URK_LIB_cap08_negociacion_v1.0_20261228.md` — Cap. 8 (Negociación).
+- `04_PRODUCTO/URK_LIB_cap09_habitos_v1.0_20261228.md` — Cap. 9 (Hábitos).
+- `04_PRODUCTO/URK_LIB_cap10_marketing_v1.0_20261228.md` — Cap. 10 (Marketing).
